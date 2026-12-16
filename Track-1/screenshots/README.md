@@ -8,5 +8,4 @@ This folder contains consolidated visual evidence from the Google Cloud Gen AI A
 
 Includes:
 - Coffee Barista AI Agent project evidence from Google Cloud.
-- Cloud Run deployment screenshot.
 - Gen AI Academy APAC submission confirmation evidence.
