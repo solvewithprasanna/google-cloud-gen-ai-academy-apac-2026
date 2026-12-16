@@ -1,9 +1,11 @@
-Workshop Screenshots
+# Workshop Screenshots
 
-This folder contains visual evidence from the Google Cloud Gen AI Academy APAC 2026 – Track 3 workshop.
+This folder contains consolidated visual evidence from the Google Cloud Gen AI Academy APAC 2026 – Track 3 workshop.
 
-Screenshots
+## Contents
 
-cloud-shell-project-files.png – Original Coffee Shop Manager Assistant project structure in Google Cloud Shell.
+**Track-3_Workshop_Screenshots.pdf**
 
-academy-submission-confirmation.png – Email confirmation of successful Gen AI Academy APAC Edition submission, received on August 21, 2026.
+Includes:
+- Original Coffee Shop Manager Assistant project file structure in Google Cloud Shell.
+- Email confirmation of successful Gen AI Academy APAC Edition submission on August 21, 2026.
